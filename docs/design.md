@@ -1,0 +1,6 @@
+# Short design study (December 2026)
+- [Gitleaks](https://github.com/gitleaks/gitleaks) is a mature MIT secret/history scanner with redaction. DevKit's small working-tree privacy scan complements it with sensitive-path and basic PII hints. No Gitleaks code or rules are copied, and DevKit is not a substitute.
+- [Android lint](https://developer.android.com/studio/write/lint) checks Android source with full toolchain context; [bundletool](https://developer.android.com/tools/bundletool) handles constructed app bundles and split APKs. The static DevKit check needs neither SDK nor project execution; always use the official tools for release QA.
+- [git-cliff](https://github.com/orhun/git-cliff) produces changelogs from Git history (MIT or Apache-2.0). DevKit instead renders an explicit set of release, QA, known-issue, and checklist facts without running Git against the scanned project.
+- Focus: one reproducible offline start-of-release check and Arabic reports for small mixed Android/game teams. Generated reports carry scope, severity and stable codes rather than a misleading pass badge.
+- Runtime uses Python standard library. Pinned setuptools is build-only. Actions are separate CI infrastructure; no borrowed implementation, external icons, SDKs, cloud services, or bundled dependencies.

@@ -1,0 +1,7 @@
+{
+  "release": "Demo 0.1.0",
+  "changes": ["Added a local example.", "إضافة مثال محلي."],
+  "tests": ["Synthetic reminder: record only tests actually executed."],
+  "issues": ["No engine was run."],
+  "checklist": ["Review licenses", "Verify signing in the release environment"]
+}

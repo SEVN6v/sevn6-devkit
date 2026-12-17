@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools==84.2.1"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sevn6-devkit"
+version = "0.1.0"
+description = "Offline bilingual project and release preflight for small studios"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+license-files = ["LICENSE"]
+dependencies = []
+
+[project.scripts]
+sevn6-devkit = "sevn6_devkit.__main__:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

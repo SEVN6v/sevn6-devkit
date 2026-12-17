@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" role="img" aria-labelledby="title">
+  <title id="title">SEVN6 DevKit</title><defs><linearGradient id="g" x2="1" y2="1"><stop stop-color="#2467ff"/><stop offset="0.55" stop-color="#2cd6f0"/><stop offset="1" stop-color="#9e5df5"/></linearGradient></defs>
+  <rect width="80" height="80" rx="20" fill="#121e38"/><path d="M30 26 16 40l14 14 M50 26l14 14-14 14 M46 22 34 58" fill="none" stroke="url(#g)" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
